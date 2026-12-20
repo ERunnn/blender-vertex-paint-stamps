@@ -8,6 +8,15 @@
 一套适用于 Blender **Vertex Paint（顶点绘制）** 的纹理笔刷。笔尖是为本项目独立绘制的透明 PNG，并已打包进 `.blend` 资产文件。
 
 **English** — Original procedural stamp brushes for Blender 4.5+ Vertex Paint.
+## 目录
+
+- [效果预览](#效果预览)
+- [项目简介](#项目简介)
+- [笔刷内容](#笔刷内容)
+- [安装与使用](#安装与使用)
+- [常见问题](#常见问题)
+- [贡献与致谢](#贡献与致谢)
+- [附录](#附录)
 
 ## 效果预览
 
@@ -83,6 +92,7 @@ Vertex Paint 存储的是网格顶点颜色。低面数网格无法保留很细�
 - `assets/stamps/`：独立绘制的透明笔尖 PNG。`docs/brush-preview.png`：笔尖纹理预览。
 - `tools/make_stamps.py`：生成独立笔尖 PNG 的脚本。
 - 资产与脚本采用 [CC BY 4.0](LICENSE)。致谢原作者不替代本项目许可证。
+
 
 
 
