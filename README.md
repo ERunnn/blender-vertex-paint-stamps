@@ -5,7 +5,7 @@
 
 > 将 Pepe School Land V3 的笔触风格，改编为 Blender 网格顶点绘制笔刷。
 
-一套受 **Pepe School Land - Brush Pack V3** 启发、适用于 Blender **Vertex Paint（顶点绘制）** 的社区改编笔刷。笔尖是为本项目独立绘制的透明 PNG，并已打包进 `.blend` 资产文件。
+原版是 **Pepe School Land - Brush Pack V3** 的 Grease Pencil 笔刷 preset；本项目将笔刷用途改编到 Blender 网格 **Vertex Paint（顶点绘制）**。笔尖透明 PNG 为本项目独立重绘，并已打包进 `.blend` 资产文件。
 
 **English** — An independent Vertex Paint adaptation inspired by Pepe School Land Brush Pack V3.
 
@@ -93,6 +93,7 @@ Vertex Paint 存储的是网格顶点颜色。低面数网格无法保留很细�
 - `assets/stamps/`：独立绘制的透明笔尖 PNG。`docs/brush-preview.png`：笔尖纹理预览。
 - `tools/make_stamps.py`：生成独立笔尖 PNG 的脚本。
 - 资产与脚本采用 [CC BY 4.0](LICENSE)。致谢原作者不替代本项目许可证。
+
 
 
 
